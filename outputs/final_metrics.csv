@@ -1,0 +1,2 @@
+split,threshold,accuracy,precision,recall,f1,roc_auc,pr_auc,brier,n_samples,n_normal,n_pneumonia
+test,0.7227,0.8862,0.8881,0.9359,0.9114,0.9473,0.9583,0.1003,624,234,390

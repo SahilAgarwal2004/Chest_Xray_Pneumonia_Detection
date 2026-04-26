@@ -1,0 +1,2 @@
+run_tag,no_pruning,no_cross_attention,no_dual_stream,no_parameter_sharing,epochs_run,val_acc,val_f1,val_roc_auc,val_pr_auc,val_precision,val_recall
+full,False,False,False,False,15,0.9375,0.94118,0.95312,0.95263,0.88889,1.0
